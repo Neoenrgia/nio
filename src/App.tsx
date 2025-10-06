@@ -6,7 +6,7 @@ function App() {
 
   const handleConsultarFatura = (e: React.FormEvent) => {
     e.preventDefault();
-    window.open('https://wa.me/5511951689398?text=Atendimento - Consulta de 2ª Via de Fatura', '_blank');
+    window.open('https://wa.me/5511954577006?text=Atendimento - Consulta de 2ª Via de Fatura', '_blank');
   };
 
   return (
@@ -37,7 +37,7 @@ function App() {
             Conecte-se com a melhor internet da região. Velocidade, estabilidade e suporte de qualidade.
           </p>
           <a
-            href="https://wa.me/5511951689398?text=Atendimento"
+            href="https://wa.me/5511954577006?text=Atendimento"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition transform hover:scale-105"
@@ -119,7 +119,7 @@ function App() {
                   Wi-Fi grátis
                 </li>
               </ul>
-              <a href="https://wa.me/5511951689398?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-green-100 text-green-800 py-3 rounded-lg font-semibold hover:bg-green-200 transition">
+              <a href="https://wa.me/5511954577006?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-green-100 text-green-800 py-3 rounded-lg font-semibold hover:bg-green-200 transition">
                 Contratar
               </a>
             </div>
@@ -150,7 +150,7 @@ function App() {
                   Wi-Fi 5 grátis
                 </li>
               </ul>
-              <a href="https://wa.me/5511951689398?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-white text-green-600 py-3 rounded-lg font-semibold hover:bg-green-50 transition">
+              <a href="https://wa.me/5511954577006?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-white text-green-600 py-3 rounded-lg font-semibold hover:bg-green-50 transition">
                 Contratar
               </a>
             </div>
@@ -178,7 +178,7 @@ function App() {
                   Wi-Fi 6 grátis
                 </li>
               </ul>
-              <a href="https://wa.me/5511951689398?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-green-100 text-green-800 py-3 rounded-lg font-semibold hover:bg-green-200 transition">
+              <a href="https://wa.me/5511954577006?text=Atendimento" target="_blank" rel="noopener noreferrer" className="block w-full text-center bg-green-100 text-green-800 py-3 rounded-lg font-semibold hover:bg-green-200 transition">
                 Contratar
               </a>
             </div>
@@ -243,8 +243,8 @@ function App() {
                 <Phone className="w-8 h-8 text-green-600" />
               </div>
               <h4 className="font-semibold text-lg text-slate-800 mb-2">WhatsApp</h4>
-              <a href="https://wa.me/5511951689398?text=Atendimento" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline">
-                (11) 95168-9398
+              <a href="https://wa.me/5511954577006?text=Atendimento" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline">
+                (11) 95457-7006
               </a>
             </div>
 
@@ -286,7 +286,7 @@ function App() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/5511951689398?text=Atendimento"
+        href="https://wa.me/5511954577006?text=Atendimento"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center hover:bg-green-600 transition transform hover:scale-110 z-50"
