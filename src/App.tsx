@@ -37,7 +37,7 @@ function App() {
             Conecte-se com a melhor internet da região. Velocidade, estabilidade e suporte de qualidade.
           </p>
           <a
-            href="https://wa.me/5511954577006?text=Atendimento"
+            href="https://wa.me/5511953566697?text=Atendimento"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition transform hover:scale-105"
